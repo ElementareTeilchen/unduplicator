@@ -1,7 +1,7 @@
 # unduplicator
 Finds and fixes duplicates of sys_file entries pointing to the same file. Merges all references to point to the remaining sys_file entry.
 
-Tested successfully with TYPO3 v12.
+Supports TYPO3 v13 and v14. The last version supporting TYPO3 v12 is 3.1.2.
 
 ## Warning
 
